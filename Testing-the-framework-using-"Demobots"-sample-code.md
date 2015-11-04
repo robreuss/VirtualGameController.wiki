@@ -4,5 +4,6 @@ Modifying DemoBots to use the VirtualGameController framework involves a small n
 
 The steps are as follows:
 
-* Do a global search and replace in the DemoBots project, replacing "GCC" with "VgcC", which functions to update all GCController class references to the VirtualGameController VgcController class. Important note, however: Do not update the type references for handlers because VirtualGameController uses the GCController version of those.  Specifically, "GCControllerButtonValueChangedHandler" and "GCControllerDirectionPadValueChangedHandler" should NOT be modified.
+* Perform a global search and replace in the DemoBots project, replacing "GCC" with "VgcC", which functions to update all GCController class references to the VirtualGameController VgcController class. Important note, however: Do not update the type references for handlers because VirtualGameController uses the GCController version of those.  Specifically, "GCControllerButtonValueChangedHandler" and "GCControllerDirectionPadValueChangedHandler" should NOT be modified.
+
 * It is recommended that you utilize the VirtualGameController frameworks rather than using source code.  
