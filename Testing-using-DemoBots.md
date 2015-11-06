@@ -30,3 +30,5 @@ Add the following line to the viewDidLoad method of GameViewController.swift for
 ````swift
 VgcManager.startAs(.Central, appIdentifier: "")
 ````
+
+Use one of the "Peripheral" sample projects as your game controller!
