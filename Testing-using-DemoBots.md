@@ -2,8 +2,8 @@ Here are the steps for getting VirtualGameController up and running in DemoBots.
 
 1. Download DemoBots: https://developer.apple.com/library/prerelease/ios/samplecode/DemoBots/Introduction/Intro.html
 2. Perform a case-sensitive global search/replace from "GCController" to "VGCController", with these two exceptions:
-* GCControllerDirectionPadValueChangedHandler
-* GCControllerButtonValueChangedHandler
+`GCControllerDirectionPadValueChangedHandler`
+`GCControllerButtonValueChangedHandler`
 3. Add the following import statement each place where "import GameController" appears:
 
 ````swift
