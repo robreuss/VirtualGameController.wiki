@@ -21,7 +21,7 @@ import VirtualGameController
 ````swift
 import VirtualGameController
 ````
-6. Add the following line to the viewDidLoad method of GameViewController.swift for each platform:
+7. Add the following line to the viewDidLoad method of GameViewController.swift for each platform:
 ````swift
 VgcManager.startAs(.Central, appIdentifier: "")
 ````
