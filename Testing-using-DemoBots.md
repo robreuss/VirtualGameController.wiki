@@ -8,7 +8,7 @@ Here are the steps for getting VirtualGameController up and running in DemoBots.
 
 1. Add the following import statement each place where "import GameController" appears:
 
-    ````swift
+    ````swift 
     import GameController
     ````
     becomes
@@ -26,11 +26,11 @@ Here are the steps for getting VirtualGameController up and running in DemoBots.
 import VirtualGameController
 ````
 
-Add the following line to the viewDidLoad method of GameViewController.swift for each platform:
+1. Add the following line to the viewDidLoad method of GameViewController.swift for each platform:
 ````swift
 VgcManager.startAs(.Central, appIdentifier: "")
 ````
 
-Use one of the "Peripheral" sample projects as your game controller!
+1. Use one of the "Peripheral" sample projects as your game controller!
 
-Note one limitation is that when using the Apple TV version, you must use the Remote to start the game because of issues related to how *DemoBots* implements [this functionality](https://developer.apple.com/library/prerelease/ios/documentation/ServicesDiscovery/Conceptual/GameControllerPG/ControllingInputontvOS/ControllingInputontvOS.html#//apple_ref/doc/uid/TP40013276-CH7-DontLinkElementID_13) (see the last paragraph on that page).
+    Note one limitation is that when using the Apple TV version, you must use the Remote to start the game because of issues related to how *DemoBots* implements [this functionality](https://developer.apple.com/library/prerelease/ios/documentation/ServicesDiscovery/Conceptual/GameControllerPG/ControllingInputontvOS/ControllingInputontvOS.html#//apple_ref/doc/uid/TP40013276-CH7-DontLinkElementID_13) (see the last paragraph on that page).
