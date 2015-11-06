@@ -1,27 +1,27 @@
 Here are the steps for getting VirtualGameController up and running in DemoBots.
 
-Download DemoBots: https://developer.apple.com/library/prerelease/ios/samplecode/DemoBots/Introduction/Intro.html
+1. Download DemoBots: https://developer.apple.com/library/prerelease/ios/samplecode/DemoBots/Introduction/Intro.html
 
-Perform a case-sensitive global search/replace from "GCController" to "VGCController", with these two exceptions:
+1. Perform a case-sensitive global search/replace from "GCController" to "VGCController", with these two exceptions:
 `GCControllerDirectionPadValueChangedHandler`
 `GCControllerButtonValueChangedHandler`
 
-Add the following import statement each place where "import GameController" appears:
+1. Add the following import statement each place where "import GameController" appears:
 
-````swift
-import GameController
-````
-becomes
-````swift
-import GameController
-import VirtualGameController
-````
+    ````swift
+    import GameController
+    ````
+    becomes
+    ````swift
+    import GameController
+    import VirtualGameController
+    ````
 
-For each platform you wish to try using DemoBots on (iOS, OS X, tvOS), add the _platform-specific_ VirtualGameController framework file from the VirtualGameController framework projects to the DemoBots project, being careful when you add them to select the correct target (iOS, OS X or tvOS). You'll find the framework files within each Framework Project under Products - use "Show in Finder" to get to the file you need to add to DemoBots.  
+1. For each platform you wish to try using DemoBots on (iOS, OS X, tvOS), add the _platform-specific_ VirtualGameController framework file from the VirtualGameController framework projects to the DemoBots project, being careful when you add them to select the correct target (iOS, OS X or tvOS). You'll find the framework files within each Framework Project under Products - use "Show in Finder" to get to the file you need to add to DemoBots.  
 
-Make sure to add the framework to the Embedded Binaries section on the General tab for each target.
+    Make sure to add the framework to the Embedded Binaries section on the General tab for each target.
 
-Add a framework import statement to GameViewController.swift for each platform:
+1. Add a framework import statement to GameViewController.swift for each platform:
 ````swift
 import VirtualGameController
 ````
