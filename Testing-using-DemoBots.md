@@ -17,7 +17,7 @@ import GameController
 import VirtualGameController
 ````
 
-For each platform you wish to try using DemoBots on (iOS, OS X, tvOS), add the platform-specific VirtualGameController framework file from the VirtualGameController framework projects to the DemoBots project, being careful when you add them to select the correct target (iOS, OS X or tvOS). You'll find the framework files within each Framework Project under Products - use "Show in Finder" to get to the file you need to add to DemoBots.  
+For each platform you wish to try using DemoBots on (iOS, OS X, tvOS), add the _platform-specific_ VirtualGameController framework file from the VirtualGameController framework projects to the DemoBots project, being careful when you add them to select the correct target (iOS, OS X or tvOS). You'll find the framework files within each Framework Project under Products - use "Show in Finder" to get to the file you need to add to DemoBots.  
 
 Make sure to add the framework to the Embedded Binaries section on the General tab for each target.
 
