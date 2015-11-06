@@ -32,3 +32,5 @@ VgcManager.startAs(.Central, appIdentifier: "")
 ````
 
 Use one of the "Peripheral" sample projects as your game controller!
+
+Note one limitation is that when using the Apple TV version, you must use the Remote to start the game because of issues related to how *DemoBots* implements [this functionality](https://developer.apple.com/library/prerelease/ios/documentation/ServicesDiscovery/Conceptual/GameControllerPG/ControllingInputontvOS/ControllingInputontvOS.html#//apple_ref/doc/uid/TP40013276-CH7-DontLinkElementID_13) (see the last paragraph on that page).
