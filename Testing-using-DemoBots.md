@@ -22,14 +22,14 @@ Here are the steps for getting VirtualGameController up and running in DemoBots.
     Make sure to add the framework to the Embedded Binaries section on the General tab for each target.
 
 1. Add a framework import statement to GameViewController.swift for each platform:
-````swift
-import VirtualGameController
-````
+    ````swift
+    import VirtualGameController
+    ````
 
 1. Add the following line to the viewDidLoad method of GameViewController.swift for each platform:
-````swift
-VgcManager.startAs(.Central, appIdentifier: "")
-````
+    ````swift
+    VgcManager.startAs(.Central, appIdentifier: "")
+    ````
 
 1. Use one of the "Peripheral" sample projects as your game controller!
 
