@@ -1,5 +1,3 @@
-# Custom Elements
-
 ## Sample Projects
 Exploring any one of the sample projects is a good way to understand how custom elements work.
 ## Defining Your Custom Elements
