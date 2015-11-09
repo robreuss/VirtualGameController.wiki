@@ -3,7 +3,9 @@
 ## Sample Projects
 Exploring any one of the sample projects is a good way to understand how custom elements work.
 ## Defining Your Custom Elements
-Custom elements are defined in a class that descends from ````CustomElementsSuperclass````.  The recommended file name is ````VgcCustomElements.swift```` and the recommended class name is ````CustomElements````.  Here is the custom elements file from the same projects - explanations contained in in-line comments:
+Custom elements are defined in a class that descends from ````CustomElementsSuperclass````.  The recommended file name is ````VgcCustomElements.swift```` and the recommended class name is ````CustomElements````.  
+
+Here is the custom elements file from the sample projects - explanations contained in in-line comments:
 
 ````swift
 import Foundation
@@ -88,3 +90,5 @@ Elements.customElements.valueChangedHandler = { (controller, element) in
     
 }
 ````
+## If You Don't Need Custom Elements
+You can pass a ````customElements()```` with no elements defined to ````startAs````.
