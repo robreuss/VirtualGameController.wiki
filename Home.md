@@ -1,1 +1,1 @@
-Welcome to the VirtualGameController wiki!
+See the sidebar for available articles.
