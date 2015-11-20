@@ -1,1 +1,1 @@
-Coming soon!
+Coming soon!  For now, see the IOS sample apps for some code that demonstrates this.
