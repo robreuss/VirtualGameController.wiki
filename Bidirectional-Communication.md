@@ -1,1 +1,1 @@
-Coming soon!  For now, see the IOS sample apps for some code that demonstrates this.
+Coming soon!  For now, see the IOS sample apps for some code that demonstrates sending from a Central to a Peripheral.
