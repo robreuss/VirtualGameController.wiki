@@ -1,1 +1,1 @@
-Coming soon.
+Coming soon.  See sample projects for now.
