@@ -1,0 +1,7 @@
+A number of sample projects are included that demonstrate the app roles (Peripheral, Bridge and Central) for different platforms (iOS, tvOS, OS X, watchOS), along with projects that demonstrates the use of Objective C and SceneKit.  They are delivered with the framework projects as submodules.  
+
+Other notes on sample projects:
+
+- To explore using your _Apple Watch_ as a controller, use the __iOS Peripheral__ sample, which is setup as a watchOS project.  A watch can interact with the iPhone it is paired to as either a Bridge (forwarding values to some other Central) or as a Central (displaying the game interface directly on the paired iPhone).  Discovery of paired watches is automatic.
+- Checking out the SceneKit sample project is a great way to evaluate the motion capabilities of the framework, as well as being fun.  It is implemented as a single project with shared code for targetting iOS, OSX and tvOS.
+- There are also instructions on the Wiki for testing using [DemoBots](https://github.com/robreuss/VirtualGameController/wiki/Testing-using-DemoBots) (in Swift) and [SceneKitVehicle](https://github.com/robreuss/VirtualGameController/wiki/Testing-using-SceneKitVehicle) (in Objective C) sample projects from Apple.
