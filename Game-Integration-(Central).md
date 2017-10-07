@@ -44,7 +44,5 @@ There are a few features supported by a Central that exceed the capabilities of 
 - [Custom Mapping](https://github.com/robreuss/VirtualGameController/wiki/Custom-Mappings)
 - [Peripheral Setup from the Central](https://github.com/robreuss/VirtualGameController/wiki/Peripheral-Setup-from-the-Central)
 
-
-
 #### Other
 There is a method provided on instances of VgcController called ````controller.vibrateDevice```` that will vibrate an iPhone, and if a watch app is integrated with that phone, the vibrate request will be forwarded to the watch as well, resulting in haptic feedback (wrist click).
