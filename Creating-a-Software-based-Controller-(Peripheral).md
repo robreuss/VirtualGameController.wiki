@@ -1,3 +1,6 @@
+#### Sample Project
+See the project named "Peripheral_iOS" for a reference implementation of a Peripheral. Most all possible functionality is represented in that project, particularly the ViewController.  It can be used to drive the other sample projects that execute as Centrals, but especially with the Central reference implementation called "Central_iOS".  
+
 #### Initialization
 Note that in the following example, no custom elements or custom mappings are being set.  See elsewhere in this document for a discussion of how those are handled (or see the sample projects). 
 
