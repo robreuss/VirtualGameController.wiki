@@ -108,5 +108,3 @@ VgcManager.peripheral.motion.enableLowPassFilter = true
 ```
 
 It is important for performance reasons to reduce updateInterval as much as you can, and to disable motion inputs that are not used in your game.
-
-#### Local Controller Behavior
